@@ -1,0 +1,2 @@
+gcc -pthread p3220289-p3220059-pizza.c -o p3220289-p3220059-pizza
+./p3220289-p3220059-pizza 100 10
